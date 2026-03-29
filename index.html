@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mi web</title>
+</head>
+
+<body style="background-color:white; text-align:center; font-family:'Comic Sans MS'; margin-top:100px;">
+
+  <h1 style="font-size:60px; color:black;">
+    puto el q lee
+  </h1>
+
+  <br>
+
+  <button onclick="incorrecto()" style="padding:15px 25px; font-size:18px; background-color:blue; color:white; border:none; cursor:pointer;">
+    no soy autista
+  </button>
+
+  <button onclick="correcto()" style="padding:15px 25px; font-size:18px; background-color:blue; color:white; border:none; cursor:pointer;">
+    soy autista
+  </button>
+
+  <br><br>
+
+  <div id="resultado"></div>
+
+  <script>
+    function incorrecto() {
+      document.getElementById("resultado").innerHTML = "<p style='font-size:24px;'>INCORRECTO, mentira</p>";
+    }
+
+    function correcto() {
+      document.getElementById("resultado").innerHTML = `
+        <p style='font-size:24px;'>Bien 😎</p>
+        <br>
+        <button onclick="irAPlaylist()" style="padding:15px 25px; font-size:18px; background-color:blue; color:white; border:none; cursor:pointer;">
+          ir a la playlist
+        </button>
+      `;
+    }
+
+    function irAPlaylist() {
+      window.open("https://open.spotify.com/playlist/37i9dQZF1DZ06evO0nT692", "_blank");
+    }
+  </script>
+
+</body>
+</html>
